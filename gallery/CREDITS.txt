@@ -1,0 +1,10 @@
+Sample photos from Unsplash, used under the Unsplash License (https://unsplash.com/license).
+Source of each file: https://images.unsplash.com/<id>
+
+portrait-1.jpg  photo-1580489944761-15a19d654956
+portrait-2.jpg  photo-1564564244660-5d73c057f2d2
+group.jpg       photo-1625283518288-00362afc8663
+mountains.jpg   photo-1594175268654-e60bea6c037c
+beach.jpg       photo-1647962431451-d0fdaf1cf21c
+product.jpg     photo-1505740420928-5e560c06d30e
+sport.jpg       photo-1727094141271-9bea5bc8c757
